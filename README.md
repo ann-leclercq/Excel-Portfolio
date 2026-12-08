@@ -25,6 +25,7 @@ I’m currently finishing a **Data Analytics certificate** at **Waubonsee Commun
 | **[Sample Tracker Dashboard](manufacturer-two-sample-tracker/)**<br>Manufacturer Two · caps and closures | How many samples are we sending, who are the heaviest requesters, and are we paying for shipments that actually went out? | Excel tables, pivot tables with date grouping, slicers, line chart |
 | **[Book Stock Review](book-stock-review/)**<br>Lakeshore Press · book publishing (synthetic) | Where is the inventory money sitting? *($262K in overstock, and cookbooks tie up **$26,736 per overstocked title**, 3× any other imprint.)* | SQL joins, pivot tables, slicers, stoplight conditional formatting |
 | **[Open PO & Vendor Follow-up](open-po-vendor-followup/)**<br>Kendall Coating Works · coatings manufacturing (synthetic) | Which purchase orders are late, and which vendors do we call first? *(13 POs, **$23,550 past due**, 69% of it at one resin vendor.)* | SQL joins, IN, DISTINCT, nested IF, pivot tables, slicers, KPI tiles |
+| **[Shipping Packet Audit](shipping-packet-audit/)**<br>Kendall Coating Works · coatings manufacturing (synthetic) | Do 150 shipping packets match their sales orders and invoices? *(35 failed, and **$30,966 shipped but was never billed**.)* | SQL joins, multi-condition filters, column-to-column comparisons, COUNTIF, nested IF, pivot tables, KPI tiles |
 
 ## About the data
 
