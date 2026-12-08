@@ -1,0 +1,7 @@
+Machine_ID,Machine_Name,Machine_Type,Department
+M01,Powder Coat Line 1,Powder Coat,Finishing
+M02,Powder Coat Line 2,Powder Coat,Finishing
+M03,Paint Booth A,Liquid Paint,Finishing
+M04,Paint Booth B,Liquid Paint,Finishing
+M05,Cure Oven,Oven,Finishing
+M06,Batch Mixer,Mixing,Batching

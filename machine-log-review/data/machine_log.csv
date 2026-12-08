@@ -1,0 +1,229 @@
+Log_ID,Log_Date,Machine_ID,Shift,Operator,Scheduled_Hours,Run_Hours,Downtime_Hours,Downtime_Reason
+L-5001,2026-11-02,M01,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5002,2026-11-02,M01,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5003,2026-11-02,M02,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5004,2026-11-02,M02,2nd,Marisol,8.0,4.0,4.0,Mechanical
+L-5005,2026-11-02,M03,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5006,2026-11-02,M03,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5007,2026-11-02,M04,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5008,2026-11-02,M04,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5009,2026-11-02,M05,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5010,2026-11-02,M05,2nd,Hollis,8.0,8.0,0.0,No Downtime
+L-5011,2026-11-02,M06,1st,Trent,8.0,6.0,2.0,Mechanical
+L-5012,2026-11-02,M06,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5013,2026-11-03,M01,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5014,2026-11-03,M01,2nd,Ahmed,8.0,7.5,0.5,Changeover
+L-5015,2026-11-03,M02,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5016,2026-11-03,M02,2nd,Marisol,8.0,3.0,5.0,Mechanical
+L-5017,2026-11-03,M03,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5018,2026-11-03,M03,2nd,Dana,8.0,7.0,1.0,Changeover
+L-5019,2026-11-03,M04,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5020,2026-11-03,M04,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5021,2026-11-03,M05,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5022,2026-11-03,M05,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5023,2026-11-03,M06,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5024,2026-11-03,M06,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5025,2026-11-04,M01,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5026,2026-11-04,M01,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5027,2026-11-04,M02,1st,Luis,8.0,7.0,1.0,Mechanical
+L-5028,2026-11-04,M02,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5029,2026-11-04,M03,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5030,2026-11-04,M03,2nd,Ahmed,8.0,6.0,2.0,Mechanical
+L-5031,2026-11-04,M04,1st,Dana,8.0,7.0,1.0,Changeover
+L-5032,2026-11-04,M04,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5033,2026-11-04,M05,1st,Hollis,8.0,7.0,1.0,Changeover
+L-5034,2026-11-04,M05,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5035,2026-11-04,M06,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5036,2026-11-04,M06,2nd,Keith,8.0,8.0,0.0,No Downtime
+L-5037,2026-11-05,M01,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5038,2026-11-05,M01,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5039,2026-11-05,M02,1st,Dana,8.0,7.0,1.0,Changeover
+L-5040,2026-11-05,M02,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5041,2026-11-05,M03,1st,Marisol,8.0,7.5,0.5,Mechanical
+L-5042,2026-11-05,M03,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5043,2026-11-05,M04,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5044,2026-11-05,M04,2nd,,8.0,4.0,4.0,No Operator
+L-5045,2026-11-05,M05,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5046,2026-11-05,M05,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5047,2026-11-05,M06,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5048,2026-11-05,M06,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5049,2026-11-06,M01,1st,Renee,8.0,6.0,2.0,Planned Maintenance
+L-5050,2026-11-06,M01,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5051,2026-11-06,M02,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5052,2026-11-06,M02,2nd,Dana,8.0,5.0,3.0,Mechanical
+L-5053,2026-11-06,M03,1st,Keith,8.0,6.5,1.5,Changeover
+L-5054,2026-11-06,M03,2nd,,8.0,4.0,4.0,No Operator
+L-5055,2026-11-06,M04,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5056,2026-11-06,M04,2nd,Keith,8.0,8.0,0.0,No Downtime
+L-5057,2026-11-06,M05,1st,Renee,8.0,6.0,2.0,Planned Maintenance
+L-5058,2026-11-06,M05,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5059,2026-11-06,M06,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5060,2026-11-06,M06,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5061,2026-11-09,M01,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5062,2026-11-09,M01,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5063,2026-11-09,M02,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5064,2026-11-09,M02,2nd,Trent,8.0,6.0,2.0,Mechanical
+L-5065,2026-11-09,M03,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5066,2026-11-09,M03,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5067,2026-11-09,M04,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5068,2026-11-09,M04,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5069,2026-11-09,M05,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5070,2026-11-09,M05,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5071,2026-11-09,M06,1st,Keith,8.0,2.5,5.5,Material Shortage
+L-5072,2026-11-09,M06,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5073,2026-11-10,M01,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5074,2026-11-10,M01,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5075,2026-11-10,M02,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5076,2026-11-10,M02,2nd,Hollis,8.0,6.0,2.0,Mechanical
+L-5077,2026-11-10,M03,1st,Renee,8.0,6.5,1.5,Changeover
+L-5078,2026-11-10,M03,2nd,Trent,8.0,4.0,4.0,Material Shortage
+L-5079,2026-11-10,M04,1st,Luis,8.0,7.0,1.0,Changeover
+L-5080,2026-11-10,M04,2nd,,8.0,4.0,4.0,No Operator
+L-5081,2026-11-10,M05,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5082,2026-11-10,M05,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5083,2026-11-10,M06,1st,Luis,8.0,2.5,5.5,Material Shortage
+L-5084,2026-11-10,M06,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5085,2026-11-11,M01,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5086,2026-11-11,M01,2nd,Keith,8.0,8.0,0.0,No Downtime
+L-5087,2026-11-11,M02,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5088,2026-11-11,M02,2nd,Renee,8.0,4.0,4.0,Mechanical
+L-5089,2026-11-11,M03,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5090,2026-11-11,M03,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5091,2026-11-11,M04,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5092,2026-11-11,M04,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5093,2026-11-11,M05,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5094,2026-11-11,M05,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5095,2026-11-11,M06,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5096,2026-11-11,M06,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5097,2026-11-12,M01,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5098,2026-11-12,M01,2nd,Hollis,8.0,8.0,0.0,No Downtime
+L-5099,2026-11-12,M02,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5100,2026-11-12,M02,2nd,Hollis,8.0,4.0,4.0,Mechanical
+L-5101,2026-11-12,M03,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5102,2026-11-12,M03,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5103,2026-11-12,M04,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5104,2026-11-12,M04,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5105,2026-11-12,M05,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5106,2026-11-12,M05,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5107,2026-11-12,M06,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5108,2026-11-12,M06,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5109,2026-11-13,M01,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5110,2026-11-13,M01,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5111,2026-11-13,M02,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5112,2026-11-13,M02,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5113,2026-11-13,M03,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5114,2026-11-13,M03,2nd,Hollis,8.0,8.0,0.0,No Downtime
+L-5115,2026-11-13,M04,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5116,2026-11-13,M04,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5117,2026-11-13,M05,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5118,2026-11-13,M05,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5119,2026-11-13,M06,1st,Trent,8.0,6.5,1.5,Changeover
+L-5120,2026-11-13,M06,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5121,2026-11-16,M01,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5122,2026-11-16,M01,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5123,2026-11-16,M02,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5124,2026-11-16,M02,2nd,Hollis,8.0,8.0,0.0,No Downtime
+L-5125,2026-11-16,M03,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5126,2026-11-16,M03,2nd,Dana,8.0,6.0,2.0,Material Shortage
+L-5127,2026-11-16,M04,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5128,2026-11-16,M04,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5129,2026-11-16,M05,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5130,2026-11-16,M05,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5131,2026-11-16,M06,1st,Keith,8.0,2.0,6.0,Material Shortage
+L-5132,2026-11-16,M06,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5133,2026-11-17,M01,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5134,2026-11-17,M01,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5135,2026-11-17,M02,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5136,2026-11-17,M02,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5137,2026-11-17,M03,1st,Luis,8.0,7.0,1.0,Mechanical
+L-5138,2026-11-17,M03,2nd,Hollis,8.0,6.0,2.0,Material Shortage
+L-5139,2026-11-17,M04,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5140,2026-11-17,M04,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5141,2026-11-17,M05,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5142,2026-11-17,M05,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5143,2026-11-17,M06,1st,Keith,8.0,2.5,5.5,Material Shortage
+L-5144,2026-11-17,M06,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5145,2026-11-18,M01,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5146,2026-11-18,M01,2nd,,8.0,4.0,4.0,No Operator
+L-5147,2026-11-18,M02,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5148,2026-11-18,M02,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5149,2026-11-18,M03,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5150,2026-11-18,M03,2nd,Renee,8.0,5.0,3.0,Material Shortage
+L-5151,2026-11-18,M04,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5152,2026-11-18,M04,2nd,Dana,8.0,7.5,0.5,Changeover
+L-5153,2026-11-18,M05,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5154,2026-11-18,M05,2nd,Hollis,8.0,8.0,0.0,No Downtime
+L-5155,2026-11-18,M06,1st,Ahmed,8.0,2.0,6.0,Material Shortage
+L-5156,2026-11-18,M06,2nd,Hollis,8.0,8.0,0.0,No Downtime
+L-5157,2026-11-19,M01,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5158,2026-11-19,M01,2nd,,8.0,4.0,4.0,No Operator
+L-5159,2026-11-19,M02,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5160,2026-11-19,M02,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5161,2026-11-19,M03,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5162,2026-11-19,M03,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5163,2026-11-19,M04,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5164,2026-11-19,M04,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5165,2026-11-19,M05,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5166,2026-11-19,M05,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5167,2026-11-19,M06,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5168,2026-11-19,M06,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5169,2026-11-20,M01,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5170,2026-11-20,M01,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5171,2026-11-20,M02,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5172,2026-11-20,M02,2nd,Ahmed,8.0,5.5,2.5,Mechanical
+L-5173,2026-11-20,M03,1st,Ahmed,8.0,8.0,0.0,No Downtime
+L-5174,2026-11-20,M03,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5175,2026-11-20,M04,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5176,2026-11-20,M04,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5177,2026-11-20,M05,1st,Ahmed,8.0,7.0,1.0,Changeover
+L-5178,2026-11-20,M05,2nd,Keith,8.0,8.0,0.0,No Downtime
+L-5179,2026-11-20,M06,1st,Trent,8.0,7.5,0.5,Mechanical
+L-5180,2026-11-20,M06,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5181,2026-11-23,M01,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5182,2026-11-23,M01,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5183,2026-11-23,M02,1st,Trent,8.0,6.5,1.5,Mechanical
+L-5184,2026-11-23,M02,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5185,2026-11-23,M03,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5186,2026-11-23,M03,2nd,Ahmed,8.0,6.0,2.0,Material Shortage
+L-5187,2026-11-23,M04,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5188,2026-11-23,M04,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5189,2026-11-23,M05,1st,Luis,8.0,8.0,0.0,No Downtime
+L-5190,2026-11-23,M05,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5191,2026-11-23,M06,1st,Renee,8.0,2.5,5.5,Material Shortage
+L-5192,2026-11-23,M06,2nd,Dana,8.0,7.0,1.0,Mechanical
+L-5193,2026-11-24,M01,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5194,2026-11-24,M01,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5195,2026-11-24,M02,1st,Trent,8.0,8.0,0.0,No Downtime
+L-5196,2026-11-24,M02,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5197,2026-11-24,M03,1st,Dana,8.0,7.5,0.5,Mechanical
+L-5198,2026-11-24,M03,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5199,2026-11-24,M04,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5200,2026-11-24,M04,2nd,Keith,8.0,7.0,1.0,Mechanical
+L-5201,2026-11-24,M05,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5202,2026-11-24,M05,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5203,2026-11-24,M06,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5204,2026-11-24,M06,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5205,2026-11-25,M01,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5206,2026-11-25,M01,2nd,Marisol,8.0,8.0,0.0,No Downtime
+L-5207,2026-11-25,M02,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5208,2026-11-25,M02,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5209,2026-11-25,M03,1st,Keith,8.0,6.0,2.0,Mechanical
+L-5210,2026-11-25,M03,2nd,Hollis,8.0,8.0,0.0,No Downtime
+L-5211,2026-11-25,M04,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5212,2026-11-25,M04,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5213,2026-11-25,M05,1st,Keith,8.0,8.0,0.0,No Downtime
+L-5214,2026-11-25,M05,2nd,Dana,8.0,8.0,0.0,No Downtime
+L-5215,2026-11-25,M06,1st,Trent,8.0,7.0,1.0,Changeover
+L-5216,2026-11-25,M06,2nd,Keith,8.0,8.0,0.0,No Downtime
+L-5217,2026-11-30,M01,1st,Marisol,8.0,8.0,0.0,No Downtime
+L-5218,2026-11-30,M01,2nd,Ahmed,8.0,8.0,0.0,No Downtime
+L-5219,2026-11-30,M02,1st,Renee,8.0,8.0,0.0,No Downtime
+L-5220,2026-11-30,M02,2nd,Renee,8.0,8.0,0.0,No Downtime
+L-5221,2026-11-30,M03,1st,Hollis,8.0,8.0,0.0,No Downtime
+L-5222,2026-11-30,M03,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5223,2026-11-30,M04,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5224,2026-11-30,M04,2nd,Luis,8.0,8.0,0.0,No Downtime
+L-5225,2026-11-30,M05,1st,Dana,8.0,8.0,0.0,No Downtime
+L-5226,2026-11-30,M05,2nd,Trent,8.0,8.0,0.0,No Downtime
+L-5227,2026-11-30,M06,1st,Marisol,8.0,7.0,1.0,Changeover
+L-5228,2026-11-30,M06,2nd,Hollis,8.0,8.0,0.0,No Downtime
