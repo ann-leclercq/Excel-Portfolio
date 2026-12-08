@@ -26,6 +26,7 @@ I’m currently finishing a **Data Analytics certificate** at **Waubonsee Commun
 | **[Book Stock Review](book-stock-review/)**<br>Lakeshore Press · book publishing (synthetic) | Where is the inventory money sitting? *($262K in overstock, and cookbooks tie up **$26,736 per overstocked title**, 3× any other imprint.)* | SQL joins, pivot tables, slicers, stoplight conditional formatting |
 | **[Open PO & Vendor Follow-up](open-po-vendor-followup/)**<br>Kendall Coating Works · coatings manufacturing (synthetic) | Which purchase orders are late, and which vendors do we call first? *(13 POs, **$23,550 past due**, 69% of it at one resin vendor.)* | SQL joins, IN, DISTINCT, nested IF, pivot tables, slicers, KPI tiles |
 | **[Shipping Packet Audit](shipping-packet-audit/)**<br>Kendall Coating Works · coatings manufacturing (synthetic) | Do 150 shipping packets match their sales orders and invoices? *(35 failed, and **$30,966 shipped but was never billed**.)* | SQL joins, multi-condition filters, column-to-column comparisons, COUNTIF, nested IF, pivot tables, KPI tiles |
+| **[Machine Log Review](machine-log-review/)**<br>Kendall Coating Works · coatings manufacturing (synthetic) | Which machines lose the most production time, and why? *(124 hours down in November, and **38% of it was waiting on resin**.)* | SQL joins, COUNT with GROUP BY, pivot tables, KPI tiles, calculated uptime % |
 
 ## About the data
 
